@@ -1,0 +1,39 @@
+:root {
+    --primary: #1D5FD1;
+    --primary-dark: #133E8A;
+    --green: #15803D;
+    --text: #1F2937;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+}
+
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+}
+
+.container {
+    width: min(1248px, 100% - 48px);
+    margin-inline: auto;
+}
+
+.button {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.button--green {
+    background: var(--green);
+    color: var(--white);
+}

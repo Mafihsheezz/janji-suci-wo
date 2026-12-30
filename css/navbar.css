@@ -35,3 +35,34 @@
 .navbar__link.is-active {
     border-bottom-color: var(--white);
 }
+
+.navbar__toggle { display: none; }
+
+@media (max-width: 900px) {
+  .navbar__toggle {
+    display: block;
+    margin-left: auto;      /* dorong tombol ke kanan */
+    padding: 8px 14px;
+    font: inherit;
+    color: var(--white);
+    background: none;
+    border: 1px solid var(--white);
+    border-radius: 8px;
+  }
+  .navbar__menu {
+    display: none;          /* sembunyi sampai tombol diklik */
+    position: absolute;
+    top: 100%;              /* tepat di bawah navbar */
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 16px 24px;
+    background: var(--primary-dark);
+  }
+  .navbar__menu.is-open { display: flex; }
+  .navbar .button { margin-left: 12px; }
+}
+
+@media (max-width: 600px) {
+  .navbar .button { display: none; }
+}

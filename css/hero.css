@@ -1,34 +1,36 @@
 .hero {
-    background: var(--primary);
-    color: var(--white);
-    padding-block: 96px;
+  background: var(--primary);
+  color: var(--white);
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
 }
 
 .hero__inner {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 64px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 64px;
 }
 
 .hero__badge {
-    font-size: 14px;
-    font-weight: 500;
-    opacity: 0.85;
+  font-size: 14px;
+  font-weight: 500;
+  opacity: 0.85;
 }
 
 .hero__title {
-    margin-top: 16px;
-    font-size: 56px;
-    font-weight: 800;
-    line-height: 1.15;
+  margin-top: 16px;
+  font-size: 56px;
+  font-weight: 800;
+  line-height: 1.15;
 }
 
 .hero__text {
-    margin-top: 24px;
-    font-size: 18px;
-    line-height: 1.6;
-    opacity: 0.9;
+  margin-top: 24px;
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.9;
 }
 
 .hero__actions {
@@ -45,7 +47,7 @@
 .hero__media img {
   display: block;
   width: 100%;
-  height: 420px;
+  height: min(420px, 60vh);
   object-fit: cover;
   border-radius: 16px;
 }

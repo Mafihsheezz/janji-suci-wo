@@ -1,5 +1,9 @@
 .navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
     background: var(--primary);
+    box-shadow: inset 0 -1px 0 var(--white);
 }
 
 .navbar__inner {
@@ -10,8 +14,10 @@
 }
 
 .navbar__logo {
-    display: flex;
-    gap: 32px;
+    display: block;
+    height: 44px;
+    width: auto;
+    max-width: 100%;
 }
 
 .navbar__menu {

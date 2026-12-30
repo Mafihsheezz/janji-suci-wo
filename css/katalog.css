@@ -115,6 +115,10 @@
   object-fit: cover;
 }
 
+.catalog-item__image-link {
+  display: block;
+}
+
 .catalog-item__body {
   display: flex;
   flex: 1;
@@ -137,6 +141,10 @@
   font-size: 15px;
   font-weight: 600;
   line-height: 1.4;
+}
+
+.catalog-item h2 a:hover {
+  color: var(--primary);
 }
 
 .catalog-item__detail {
@@ -244,17 +252,12 @@
 }
 
 @media (max-width: 720px) {
-}
-
-@media (max-width: 900px) {
   .catalog-toolbar {
     align-items: flex-start;
     flex-direction: column;
     gap: 12px;
   }
-}
 
-@media (max-width: 720px) {
   .catalog-page__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lihat detail dekorasi dan perlengkapan pernikahan dari katalog Janji Suci."
+    />
+    <title>Detail Katalog | Janji Suci Wedding Organizer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/section.css" />
+    <link rel="stylesheet" href="css/katalog.css" />
+    <link rel="stylesheet" href="css/detail-item.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <a
+          class="navbar__brand"
+          href="index.html#beranda"
+          aria-label="Janji Suci, Beranda"
+        >
+          <img class="navbar__logo" src="assets/img/logo.png" alt="Janji Suci" />
+        </a>
+
+        <button
+          class="navbar__toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-menu"
+          aria-label="Buka menu navigasi"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="navbar__menu" id="primary-menu" aria-label="Navigasi utama">
+          <a class="navbar__link" href="index.html#beranda">Beranda</a>
+          <a class="navbar__link" href="paket.html">Paket</a>
+          <a class="navbar__link is-active" href="katalog.html" aria-current="page">Katalog</a>
+          <a class="navbar__link" href="index.html#galeri">Galeri</a>
+          <a class="navbar__link" href="index.html#kontak">Kontak</a>
+        </nav>
+        <a class="button button--green navbar__cta" href="index.html#konsultasi">
+          Konsultasi Gratis
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section class="catalog-detail" id="catalog-detail" hidden>
+        <div class="container">
+          <nav class="catalog-detail__breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html#beranda">Beranda</a>
+            <span aria-hidden="true">/</span>
+            <a href="katalog.html">Katalog</a>
+            <span aria-hidden="true">/</span>
+            <span id="detail-category"></span>
+            <span aria-hidden="true">/</span>
+            <span id="detail-breadcrumb-title" aria-current="page"></span>
+          </nav>
+
+          <div class="catalog-detail__layout">
+            <div class="catalog-detail__gallery">
+              <img
+                class="catalog-detail__main-image"
+                id="detail-main-image"
+                src=""
+                alt=""
+              />
+              <div
+                class="catalog-detail__thumbnails"
+                id="detail-thumbnails"
+                aria-label="Foto item"
+              ></div>
+            </div>
+
+            <div class="catalog-detail__content">
+              <span class="catalog-item__category" id="detail-category-label"></span>
+              <h1 id="detail-title"></h1>
+              <p class="catalog-detail__price" id="detail-price"></p>
+              <p class="catalog-detail__description" id="detail-description"></p>
+              <ul class="catalog-detail__features" id="detail-features"></ul>
+              <div class="catalog-detail__actions">
+                <a
+                  class="button button--green catalog-detail__contact"
+                  id="detail-contact"
+                  href="https://wa.me/6285643883438"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" />
+                    <path d="M9 8.5c.3 2 2.5 4.2 4.5 4.5l1-1 2 1c-.2 1.5-1.3 2.2-2.8 2-3.1-.4-5.8-3.1-6.2-6.2-.2-1.5.5-2.6 2-2.8l1 2-1.5 1.5Z" />
+                  </svg>
+                  Tanya Ketersediaan via WhatsApp
+                </a>
+                <a class="button catalog-detail__back" href="katalog.html">
+                  Kembali ke Katalog
+                </a>
+              </div>
+              <p class="catalog-detail__note">
+                Harga dapat berubah sesuai lokasi dan tanggal acara.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog-detail-empty" id="detail-not-found" hidden>
+        <div class="container">
+          <h1>Item katalog tidak ditemukan</h1>
+          <p>Silakan kembali ke katalog untuk memilih item yang tersedia.</p>
+          <a class="button button--blue" href="katalog.html">Kembali ke Katalog</a>
+        </div>
+      </section>
+
+      <section class="catalog-related" id="catalog-related" hidden>
+        <div class="container">
+          <h2 class="section__title">Item Terkait</h2>
+          <div class="catalog-page__grid" id="related-items"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="kontak">
+      <div class="container footer__main">
+        <div class="footer__brand">
+          <a href="index.html#beranda" aria-label="Janji Suci, kembali ke beranda">
+            <img src="assets/img/logo.png" alt="Janji Suci" />
+          </a>
+          <p>
+            Wedding Organizer di Yogyakarta yang melayani DIY dan Jawa Tengah
+            dengan perencanaan rapi, hangat, dan sepenuh hati.
+          </p>
+          <div class="footer__socials">
+            <a href="https://wa.me/6285643883438" aria-label="WhatsApp Janji Suci">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" /><path d="M9 8.5c.3 2 2.5 4.2 4.5 4.5l1-1 2 1c-.2 1.5-1.3 2.2-2.8 2-3.1-.4-5.8-3.1-6.2-6.2-.2-1.5.5-2.6 2-2.8l1 2-1.5 1.5Z" /></svg>
+            </a>
+            <a href="mailto:janji.suci.w@gmail.com" aria-label="Email Janji Suci">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></svg>
+            </a>
+          </div>
+        </div>
+        <nav class="footer__nav" aria-label="Navigasi footer">
+          <h2>Menu</h2>
+          <a href="index.html#beranda">Beranda</a>
+          <a href="paket.html">Paket</a>
+          <a href="katalog.html" aria-current="page">Katalog</a>
+          <a href="index.html#galeri">Galeri</a>
+          <a href="index.html#kontak">Kontak</a>
+        </nav>
+        <div class="footer__contact">
+          <h2>Kontak</h2>
+          <a href="https://wa.me/6285643883438">WhatsApp 0856-4388-3438</a>
+          <a href="mailto:janji.suci.w@gmail.com">janji.suci.w@gmail.com</a>
+          <p>Jl. Kaliurang Km 7, Sleman, Yogyakarta</p>
+          <p>Senin–Sabtu 09.00–17.00</p>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <p>© 2026 Janji Suci Wedding Organizer. Proyek konsep, merek fiktif</p>
+        <span>Yogyakarta · DIY &amp; Jawa Tengah</span>
+      </div>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/6285643883438"
+      aria-label="Hubungi Janji Suci melalui WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20 11.6a8 8 0 0 1-11.8 7L4 20l1.4-4.1A8 8 0 1 1 20 11.6Z" />
+        <path d="M9 8.5c.3 2 2.5 4.2 4.5 4.5l1-1 2 1c-.2 1.5-1.3 2.2-2.8 2-3.1-.4-5.8-3.1-6.2-6.2-.2-1.5.5-2.6 2-2.8l1 2-1.5 1.5Z" />
+      </svg>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script src="js/catalog-data.js"></script>
+    <script src="js/detail-item.js"></script>
+  </body>
+</html>

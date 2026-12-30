@@ -263,10 +263,14 @@
   flex-direction: column;
 }
 
-.catalog-card > img {
+.catalog-card__image-link img {
   width: 100%;
   aspect-ratio: 1.15;
   object-fit: cover;
+}
+
+.catalog-card__image-link {
+  display: block;
 }
 
 .catalog-card__body {
@@ -694,7 +698,7 @@
     margin-top: 12px;
   }
 
-  .catalog-card > img {
+  .catalog-card__image-link img {
     aspect-ratio: 1.9;
   }
 
@@ -778,7 +782,7 @@
     margin-bottom: 22px;
   }
 
-  .catalog-card > img {
+  .catalog-card__image-link img {
     aspect-ratio: 1.55;
   }
 
@@ -866,7 +870,7 @@
     padding-block: 80px 75px;
   }
 
-  .catalog-card > img {
+  .catalog-card__image-link img {
     aspect-ratio: 1.5;
   }
 
